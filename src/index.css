@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --font-urdu: "Noto Nastaliq Urdu", serif;
+  
+  --color-romantic-bg: #0a0510;
+  --color-romantic-pink: #ff7eb3;
+  --color-romantic-purple: #8e44ad;
+  --color-romantic-blue: #2c3e50;
+}
+
+@layer base {
+  body {
+    @apply bg-romantic-bg text-white overflow-x-hidden selection:bg-romantic-pink/30;
+    cursor: none;
+  }
+}
+
+.glass {
+  @apply bg-white/10 backdrop-blur-md border border-white/20;
+}
+
+.text-glow {
+  text-shadow: 0 0 10px rgba(255, 126, 179, 0.5), 0 0 20px rgba(255, 126, 179, 0.3);
+}
+
+.neon-border {
+  box-shadow: 0 0 15px rgba(142, 68, 173, 0.5), inset 0 0 10px rgba(142, 68, 173, 0.3);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0510;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #8e44ad;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ff7eb3;
+}
